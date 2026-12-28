@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeBee Finanças · Dashboard de gestão</title>
+<script src="d3.min.js"></script>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="bb-wrap">
+  <header class="bb-head">
+    <span class="bb-badge" id="fonte">Nenhum arquivo carregado</span>
+    <h1>BeBee Finanças · Gestão do grupo</h1>
+    <p class="bb-take" id="resumo-texto" hidden>No período e filtros escolhidos, o lucro foi de <b id="t-lucro">—</b> (margem de <b id="t-margem">—</b>), e a empresa com maior resultado foi <b id="t-emp">—</b>, com <b id="t-emp-lucro">—</b>.</p>
+  </header>
+
+  <section class="bb-card bb-carregar" id="carregar">
+    <h2>Carregar os lançamentos</h2>
+    <p>Escolha o CSV de lançamentos gerado pelo conversor do Omie. O arquivo é lido só no seu navegador e não é enviado para lugar nenhum.</p>
+    <div class="bb-acoes">
+      <label class="bb-botao">Escolher arquivo CSV<input type="file" id="arquivo" accept=".csv,text/csv" hidden></label>
+      <button type="button" class="bb-botao bb-sec" id="exemplo">Usar dados fictícios de exemplo</button>
+    </div>
+    <p class="bb-erro" id="erro" hidden></p>
+  </section>
+
+  <div id="painel" hidden>
+    <div class="bb-filters">
+      <label>De <select id="f-de"></select></label>
+      <label>Até <select id="f-ate"></select></label>
+      <label>Empresa <select id="f-empresa"></select></label>
+      <label>Projeto <select id="f-projeto"></select></label>
+      <label>Centro de custo <select id="f-centro"></select></label>
+      <button type="button" class="bb-botao bb-sec" id="limpar">Limpar filtros</button>
+    </div>
+
+    <div class="bb-kpis">
+      <div class="bb-card"><h3>Receitas</h3><div class="bb-big" id="k-receitas">—</div><div class="bb-sub">Total no período filtrado</div></div>
+      <div class="bb-card"><h3>Despesas</h3><div class="bb-big" id="k-despesas">—</div><div class="bb-sub">Total no período filtrado</div></div>
+      <div class="bb-card"><h3>Lucro (receitas − despesas)</h3><div class="bb-big" id="k-lucro">—</div><div class="bb-sub">Resultado no período filtrado</div></div>
+      <div class="bb-card"><h3>Margem</h3><div class="bb-big" id="k-margem">—</div><div class="bb-sub">Lucro ÷ receitas</div></div>
+    </div>
+
+    <section class="bb-card">
+      <h2>Evolução mensal</h2>
+      <p>Receitas e despesas por mês, com o lucro do mês como linha.</p>
+      <div class="bb-legend">
+        <span><i class="bb-sw s0"></i>Receitas</span><span><i class="bb-sw s1"></i>Despesas</span><span><i class="bb-sw bb-sw-line s2"></i>Lucro</span>
+      </div>
+      <div class="bb-chart" id="g-mensal"></div>
+    </section>
+
+    <section class="bb-card">
+      <h2>Resultado por empresa</h2>
+      <p>Lucro de cada empresa do grupo no período filtrado.</p>
+      <div class="bb-chart bb-chart-baixo" id="g-empresa"></div>
+      <div class="bb-tablewrap"><table class="bb-table">
+        <thead><tr><th>Empresa</th><th class="bb-num">Receitas</th><th class="bb-num">Despesas</th><th class="bb-num">Lucro</th><th class="bb-num">Margem</th></tr></thead>
+        <tbody id="tb-empresa"></tbody>
+      </table></div>
+    </section>
+
+    <section class="bb-card">
+      <h2>Resultado por projeto</h2>
+      <p>Do maior para o menor lucro. Lançamentos sem projeto no Omie aparecem como "Sem projeto".</p>
+      <div class="bb-tablewrap"><table class="bb-table">
+        <thead><tr><th>Projeto</th><th>Empresa</th><th class="bb-num">Receitas</th><th class="bb-num">Despesas</th><th class="bb-num">Lucro</th><th class="bb-num">Margem</th></tr></thead>
+        <tbody id="tb-projeto"></tbody>
+      </table></div>
+    </section>
+
+    <section class="bb-card">
+      <h2>Receitas e despesas por grupo de contas</h2>
+      <p>Total de cada grupo de categorias, com a participação no total de receitas ou de despesas.</p>
+      <div class="bb-tablewrap"><table class="bb-table">
+        <thead><tr><th>Tipo</th><th>Grupo</th><th class="bb-num">Valor</th><th class="bb-num">Participação</th></tr></thead>
+        <tbody id="tb-grupo"></tbody>
+      </table></div>
+    </section>
+
+    <section class="bb-card">
+      <h2>Despesas por centro de custo</h2>
+      <p>Lançamentos sem departamento no Omie aparecem como "Sem departamento".</p>
+      <div class="bb-chart bb-chart-baixo" id="g-centro"></div>
+    </section>
+
+    <details class="bb-notes">
+      <summary>De onde vêm os números e o que fica fora do resultado</summary>
+      <p>Os números vêm do CSV carregado (colunas <code>mes, empresa, projeto, centro_custo, tipo, categoria, valor, grupo</code>), gerado pelo <code>converter_omie.py</code> a partir do relatório "Contas a Pagar e a Receber, Por Categoria" do Omie.</p>
+      <p>Não entram em receitas, despesas e lucro: transferências entre contas, distribuição de lucros (grupo Patrimônio Líquido), investimentos, entrada de empréstimos bancários e pagamento de empréstimos. A lista fica no início de <code>dashboard.js</code>.</p>
+    </details>
+  </div>
+</div>
+<script src="dashboard.js"></script>
+</body>
+</html>

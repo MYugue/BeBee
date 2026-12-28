@@ -1,0 +1,430 @@
+mes,empresa,projeto,centro_custo,tipo,categoria,valor
+2026-01,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,171141.38
+2026-01,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,39718.26
+2026-01,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,15622.45
+2026-01,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,13684.35
+2026-01,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,13455.23
+2026-01,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,90593.39
+2026-01,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,28406.9
+2026-01,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,9994.01
+2026-01,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,7989.88
+2026-01,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,8740.49
+2026-01,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,14665.98
+2026-01,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,7612.12
+2026-01,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6952.34
+2026-02,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,176847.11
+2026-02,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,47143.35
+2026-02,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,20070.37
+2026-02,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,11734.87
+2026-02,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,15037.86
+2026-02,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,91639.98
+2026-02,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,27840.1
+2026-02,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,14123.23
+2026-02,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,8858.14
+2026-02,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,8176.73
+2026-02,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,14893.36
+2026-02,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,8662.94
+2026-02,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6890.03
+2026-03,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,197906.37
+2026-03,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,57543.53
+2026-03,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,26001.78
+2026-03,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,16455.16
+2026-03,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,17344.07
+2026-03,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,99445.9
+2026-03,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,39497.51
+2026-03,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,14583.18
+2026-03,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,11345.35
+2026-03,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,9232.88
+2026-03,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,15318.39
+2026-03,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,7758.81
+2026-03,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6182.72
+2026-04,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,181259.27
+2026-04,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,42813.37
+2026-04,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,19094.27
+2026-04,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,13202.58
+2026-04,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,13224.66
+2026-04,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,90088.48
+2026-04,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,33999.43
+2026-04,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,12558.61
+2026-04,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,9313.7
+2026-04,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,8128.7
+2026-04,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,16942.37
+2026-04,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,7554.71
+2026-04,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6587.26
+2026-05,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,226894.28
+2026-05,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,65238.89
+2026-05,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,27078.21
+2026-05,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,21222.14
+2026-05,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,20836.21
+2026-05,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,94918.31
+2026-05,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,28445.4
+2026-05,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,11205.75
+2026-05,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,8250.49
+2026-05,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,10234.11
+2026-05,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,17419.43
+2026-05,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,7799.78
+2026-05,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6959.84
+2026-06,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,207079.73
+2026-06,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,60907.11
+2026-06,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,22927.41
+2026-06,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,17094.25
+2026-06,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,18841.11
+2026-06,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,100152.76
+2026-06,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,39900.77
+2026-06,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,13828.27
+2026-06,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,9793.47
+2026-06,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,12290.13
+2026-06,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,16230.87
+2026-06,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,7437.27
+2026-06,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6138.61
+2026-07,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,169662.32
+2026-07,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,52038.87
+2026-07,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,18691.63
+2026-07,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,12474.39
+2026-07,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,13844.15
+2026-07,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,104744.87
+2026-07,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,42085.36
+2026-07,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,16346.08
+2026-07,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,9441.02
+2026-07,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,11794.76
+2026-07,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,16788.74
+2026-07,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,8159.89
+2026-07,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6435.21
+2026-08,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,203209.79
+2026-08,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,50532.51
+2026-08,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,20330.26
+2026-08,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,17567.48
+2026-08,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,17205.83
+2026-08,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,92699.01
+2026-08,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,29320.28
+2026-08,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,14586.08
+2026-08,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,10816.59
+2026-08,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,9145.92
+2026-08,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,16650.2
+2026-08,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,8276.53
+2026-08,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6281.33
+2026-09,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,218893.49
+2026-09,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,65741.06
+2026-09,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,24488.91
+2026-09,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,15473.92
+2026-09,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,17240.78
+2026-09,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,91086.08
+2026-09,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,38549.03
+2026-09,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,15224.14
+2026-09,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,9785.14
+2026-09,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,9007.56
+2026-09,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,17424.75
+2026-09,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,8824.06
+2026-09,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6190.63
+2026-10,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,214556.17
+2026-10,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,58134.85
+2026-10,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,23287.8
+2026-10,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,14372.5
+2026-10,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,16055.87
+2026-10,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,108926.61
+2026-10,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,40392.37
+2026-10,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,14198.05
+2026-10,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,9957.46
+2026-10,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,11028.37
+2026-10,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,16944.98
+2026-10,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,7615.86
+2026-10,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,6495.82
+2026-11,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Receita,Venda de serviços,251335.28
+2026-11,BeBee Tech (exemplo),Plataforma SaaS,Operações,Despesa,Pessoal e terceiros,69867.06
+2026-11,BeBee Tech (exemplo),Plataforma SaaS,Comercial,Despesa,Comissões,28625.76
+2026-11,BeBee Tech (exemplo),Plataforma SaaS,Marketing,Despesa,Mídia e eventos,18928.48
+2026-11,BeBee Tech (exemplo),Plataforma SaaS,TI,Despesa,Software e infraestrutura,19592.84
+2026-11,BeBee Tech (exemplo),Consultoria TI,Comercial,Receita,Venda de serviços,107955.3
+2026-11,BeBee Tech (exemplo),Consultoria TI,Operações,Despesa,Pessoal e terceiros,35338.43
+2026-11,BeBee Tech (exemplo),Consultoria TI,Comercial,Despesa,Comissões,14089.7
+2026-11,BeBee Tech (exemplo),Consultoria TI,Marketing,Despesa,Mídia e eventos,10050.86
+2026-11,BeBee Tech (exemplo),Consultoria TI,TI,Despesa,Software e infraestrutura,11989.21
+2026-11,BeBee Tech (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,15321.77
+2026-11,BeBee Tech (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,8756.78
+2026-11,BeBee Tech (exemplo),Sem projeto,RH,Despesa,Folha administrativa,7235.51
+2026-01,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,115534.34
+2026-01,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,47162.46
+2026-01,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,16415.55
+2026-01,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,11980.7
+2026-01,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,15225.5
+2026-01,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,65498.04
+2026-01,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,31815.94
+2026-01,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,12806.85
+2026-01,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,7977.15
+2026-01,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,7730.54
+2026-01,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,12426.25
+2026-01,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,6203.71
+2026-01,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,5215.38
+2026-02,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,143561.43
+2026-02,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,69746.89
+2026-02,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,21425.6
+2026-02,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,17736.57
+2026-02,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,17389.52
+2026-02,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,73945.97
+2026-02,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,28665.86
+2026-02,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,12446.31
+2026-02,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,9258.7
+2026-02,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,8851.01
+2026-02,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,11969.51
+2026-02,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,6833.31
+2026-02,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,5190.29
+2026-03,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,155792.72
+2026-03,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,55819.39
+2026-03,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,29672.69
+2026-03,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,21306.56
+2026-03,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,22078.66
+2026-03,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,79014.88
+2026-03,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,34228.69
+2026-03,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,15149.02
+2026-03,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,10430.99
+2026-03,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,11072.15
+2026-03,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,11487.76
+2026-03,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,6147.51
+2026-03,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,5759.57
+2026-04,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,142151.25
+2026-04,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,60761.9
+2026-04,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,24068.23
+2026-04,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,21013.07
+2026-04,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,21224.3
+2026-04,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,76328.11
+2026-04,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,32135.56
+2026-04,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,13464.69
+2026-04,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,12266.61
+2026-04,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,11009.86
+2026-04,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,12706.33
+2026-04,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,6612.45
+2026-04,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,4785.02
+2026-05,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,161110.4
+2026-05,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,73086.61
+2026-05,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,23720.22
+2026-05,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,22568.76
+2026-05,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,17330.23
+2026-05,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,73006.26
+2026-05,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,35236.94
+2026-05,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,12327.14
+2026-05,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,8897.91
+2026-05,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,11219.09
+2026-05,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,11960.46
+2026-05,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,6419.09
+2026-05,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,5375.35
+2026-06,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,161997.43
+2026-06,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,67991.99
+2026-06,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,30534.88
+2026-06,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,18461.69
+2026-06,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,21573.09
+2026-06,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,77419.71
+2026-06,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,35869.78
+2026-06,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,12826.37
+2026-06,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,9669.46
+2026-06,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,11007.08
+2026-06,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,11522.81
+2026-06,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,6247.44
+2026-06,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,5773.38
+2026-07,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,162935.59
+2026-07,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,55843.99
+2026-07,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,22719.21
+2026-07,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,20713.19
+2026-07,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,20425.06
+2026-07,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,79426.61
+2026-07,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,31235.22
+2026-07,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,15317.81
+2026-07,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,11080.45
+2026-07,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,10792.66
+2026-07,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,13827.83
+2026-07,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,6494.01
+2026-07,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,4733.21
+2026-08,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,164514.93
+2026-08,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,67918.26
+2026-08,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,29308.09
+2026-08,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,17292.41
+2026-08,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,17182.5
+2026-08,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,69230.84
+2026-08,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,29335.18
+2026-08,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,12990.28
+2026-08,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,10062.3
+2026-08,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,8605.74
+2026-08,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,12938.28
+2026-08,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,6002.62
+2026-08,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,5237.96
+2026-09,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,175740.49
+2026-09,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,67618.26
+2026-09,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,30109.94
+2026-09,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,21563.93
+2026-09,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,19670.09
+2026-09,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,85290.69
+2026-09,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,36617.25
+2026-09,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,16914.83
+2026-09,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,12013.41
+2026-09,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,11573.36
+2026-09,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,11364.37
+2026-09,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,5764.81
+2026-09,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,5652.26
+2026-10,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,183672.11
+2026-10,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,83620.19
+2026-10,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,31149.29
+2026-10,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,20390.87
+2026-10,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,20249.65
+2026-10,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,79867.37
+2026-10,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,42255.82
+2026-10,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,17203.08
+2026-10,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,13035.81
+2026-10,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,10629.84
+2026-10,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,11968.81
+2026-10,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,5799.52
+2026-10,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,5544.12
+2026-11,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Receita,Venda de serviços,190827.84
+2026-11,BeBee Serviços (exemplo),Contrato Facilities,Operações,Despesa,Pessoal e terceiros,79553.54
+2026-11,BeBee Serviços (exemplo),Contrato Facilities,Comercial,Despesa,Comissões,27527.19
+2026-11,BeBee Serviços (exemplo),Contrato Facilities,Marketing,Despesa,Mídia e eventos,26002.67
+2026-11,BeBee Serviços (exemplo),Contrato Facilities,TI,Despesa,Software e infraestrutura,25551.64
+2026-11,BeBee Serviços (exemplo),Projeto Logística,Comercial,Receita,Venda de serviços,97344.33
+2026-11,BeBee Serviços (exemplo),Projeto Logística,Operações,Despesa,Pessoal e terceiros,51851.53
+2026-11,BeBee Serviços (exemplo),Projeto Logística,Comercial,Despesa,Comissões,15957.78
+2026-11,BeBee Serviços (exemplo),Projeto Logística,Marketing,Despesa,Mídia e eventos,14948.89
+2026-11,BeBee Serviços (exemplo),Projeto Logística,TI,Despesa,Software e infraestrutura,13255.56
+2026-11,BeBee Serviços (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,13685.66
+2026-11,BeBee Serviços (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,6680.82
+2026-11,BeBee Serviços (exemplo),Sem projeto,RH,Despesa,Folha administrativa,5632.27
+2026-01,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,59316.81
+2026-01,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,18427.7
+2026-01,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,5988.2
+2026-01,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,5657.78
+2026-01,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,5637.05
+2026-01,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,38642.1
+2026-01,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,15224.81
+2026-01,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,5803.12
+2026-01,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,5032.06
+2026-01,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,4244.74
+2026-01,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,5699.82
+2026-01,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,2956.67
+2026-01,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2534.84
+2026-02,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,63419.78
+2026-02,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,19424.1
+2026-02,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,8674.19
+2026-02,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,6052.93
+2026-02,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,7141.58
+2026-02,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,44120.18
+2026-02,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,15921.53
+2026-02,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,8215.38
+2026-02,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,4878.88
+2026-02,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,6148.8
+2026-02,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,6004.49
+2026-02,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,2903.29
+2026-02,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2590.65
+2026-03,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,64810.03
+2026-03,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,19314.9
+2026-03,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,7513.05
+2026-03,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,5422.14
+2026-03,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,5744.57
+2026-03,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,43367.43
+2026-03,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,14409.19
+2026-03,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,7641.95
+2026-03,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,5141.19
+2026-03,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,5417.14
+2026-03,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,6604.86
+2026-03,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,3257.5
+2026-03,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2553.72
+2026-04,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,57897.0
+2026-04,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,17025.79
+2026-04,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,6775.26
+2026-04,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,5943.78
+2026-04,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,5736.7
+2026-04,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,46099.59
+2026-04,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,16170.98
+2026-04,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,6456.44
+2026-04,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,4682.58
+2026-04,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,4430.62
+2026-04,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,6199.76
+2026-04,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,3427.43
+2026-04,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2718.09
+2026-05,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,74222.85
+2026-05,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,21420.9
+2026-05,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,9243.56
+2026-05,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,5810.06
+2026-05,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,6397.49
+2026-05,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,49905.87
+2026-05,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,19896.55
+2026-05,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,7525.75
+2026-05,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,5605.24
+2026-05,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,5214.29
+2026-05,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,6266.21
+2026-05,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,3402.74
+2026-05,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2780.41
+2026-06,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,65187.4
+2026-06,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,18015.38
+2026-06,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,7458.97
+2026-06,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,5113.69
+2026-06,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,5893.58
+2026-06,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,56300.5
+2026-06,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,20037.98
+2026-06,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,7948.33
+2026-06,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,5617.81
+2026-06,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,6051.11
+2026-06,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,6268.67
+2026-06,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,3370.33
+2026-06,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2400.73
+2026-07,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,61118.67
+2026-07,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,17087.03
+2026-07,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,7967.83
+2026-07,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,5633.92
+2026-07,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,5210.0
+2026-07,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,48552.84
+2026-07,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,17642.03
+2026-07,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,7094.38
+2026-07,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,4341.12
+2026-07,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,4811.5
+2026-07,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,5891.62
+2026-07,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,3438.52
+2026-07,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2634.43
+2026-08,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,58447.27
+2026-08,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,18395.09
+2026-08,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,6574.85
+2026-08,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,5448.2
+2026-08,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,5247.58
+2026-08,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,54894.01
+2026-08,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,23810.55
+2026-08,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,9376.67
+2026-08,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,6506.16
+2026-08,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,6707.47
+2026-08,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,6306.02
+2026-08,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,3358.26
+2026-08,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2650.13
+2026-09,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,75183.45
+2026-09,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,23474.45
+2026-09,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,8778.13
+2026-09,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,6558.15
+2026-09,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,7389.31
+2026-09,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,54764.18
+2026-09,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,21408.27
+2026-09,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,7691.78
+2026-09,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,5402.96
+2026-09,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,5789.49
+2026-09,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,6012.36
+2026-09,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,3036.42
+2026-09,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2646.08
+2026-10,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,65531.93
+2026-10,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,19685.33
+2026-10,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,7901.97
+2026-10,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,4851.28
+2026-10,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,5426.17
+2026-10,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,54370.4
+2026-10,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,18282.46
+2026-10,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,7826.09
+2026-10,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,6744.0
+2026-10,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,6165.32
+2026-10,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,6546.36
+2026-10,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,3374.74
+2026-10,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2764.44
+2026-11,BeBee Educação (exemplo),Cursos Online,Comercial,Receita,Venda de serviços,72730.3
+2026-11,BeBee Educação (exemplo),Cursos Online,Operações,Despesa,Pessoal e terceiros,18788.46
+2026-11,BeBee Educação (exemplo),Cursos Online,Comercial,Despesa,Comissões,8463.25
+2026-11,BeBee Educação (exemplo),Cursos Online,Marketing,Despesa,Mídia e eventos,6524.36
+2026-11,BeBee Educação (exemplo),Cursos Online,TI,Despesa,Software e infraestrutura,6701.29
+2026-11,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Receita,Venda de serviços,55068.54
+2026-11,BeBee Educação (exemplo),Treinamentos Corporativos,Operações,Despesa,Pessoal e terceiros,21972.92
+2026-11,BeBee Educação (exemplo),Treinamentos Corporativos,Comercial,Despesa,Comissões,8937.73
+2026-11,BeBee Educação (exemplo),Treinamentos Corporativos,Marketing,Despesa,Mídia e eventos,5956.78
+2026-11,BeBee Educação (exemplo),Treinamentos Corporativos,TI,Despesa,Software e infraestrutura,5954.61
+2026-11,BeBee Educação (exemplo),Sem projeto,Administrativo,Despesa,Aluguel e escritório,6219.15
+2026-11,BeBee Educação (exemplo),Sem projeto,Financeiro,Despesa,Tarifas e impostos,2853.29
+2026-11,BeBee Educação (exemplo),Sem projeto,RH,Despesa,Folha administrativa,2538.97
