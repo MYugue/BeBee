@@ -2,6 +2,8 @@
 
 Dashboard financeiro (receitas, despesas, lucro, resultado por empresa, projeto, grupo de contas e centro de custo) que roda direto no navegador.
 
+> ⚠️ **Nunca envie para este repositório o CSV ou o Excel com dados reais.** O repositório é público. Ao arrastar arquivos pelo site do GitHub ("Add file > Upload files"), nada é bloqueado: o `.gitignore` não vale nesse caso. Envie só os arquivos do site e o `dados/exemplo.csv`.
+
 **Este repositório não contém dados reais.** Só há `dados/exemplo.csv`, com números fictícios. Os dados da empresa ficam no seu computador: ao abrir o site, você escolhe o CSV e ele é lido só pelo navegador, sem ser enviado para lugar nenhum.
 
 ## O que tem aqui
@@ -14,7 +16,7 @@ Dashboard financeiro (receitas, despesas, lucro, resultado por empresa, projeto,
 | `d3.min.js` | Biblioteca de gráficos (D3), incluída para o site funcionar sem depender de outro servidor |
 | `dados/exemplo.csv` | Dados fictícios para testar |
 | `converter_omie.py` | Converte a exportação do Omie no CSV que o dashboard lê |
-| `.gitignore` | Impede que planilhas e CSVs reais sejam enviados por engano |
+| `.gitignore` | Só para quem usa o git no computador: evita enviar planilhas e CSVs reais com `git add`. **Não protege envios pelo site do GitHub.** |
 
 ## Passo a passo: publicar no GitHub Pages
 
@@ -34,7 +36,7 @@ Dashboard financeiro (receitas, despesas, lucro, resultado por empresa, projeto,
    O conversor mostra quantos lançamentos gravou. Confira se o total bate com o do relatório.
 3. Abra o site e escolha o `lancamentos.csv`.
 
-Para usar o dashboard sem internet: baixe o repositório (*Code* > *Download ZIP*), coloque seu CSV em `dados/lancamentos.csv` e abra o `index.html` por um servidor local (`python -m http.server` na pasta e depois `http://localhost:8000`). Esse arquivo é ignorado pelo Git, então não sobe por engano.
+Para usar o dashboard sem internet: baixe o repositório (*Code* > *Download ZIP*), coloque seu CSV em `dados/lancamentos.csv` e abra o `index.html` por um servidor local (`python -m http.server` na pasta e depois `http://localhost:8000`). Se você usa o git no computador, o `.gitignore` impede que esse arquivo seja enviado; pelo site do GitHub, cuide para não arrastá-lo.
 
 ## Passo a passo: mudar o dashboard
 
