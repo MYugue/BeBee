@@ -54,3 +54,5 @@ Para editar pelo próprio site do GitHub: abra o arquivo, clique no lápis (*Edi
 - `tipo`: `Receita` ou `Despesa`
 - `valor`: positivo, com ponto decimal
 - `projeto` e `centro_custo` vazios viram "Sem projeto" e "Sem departamento"
+
+
